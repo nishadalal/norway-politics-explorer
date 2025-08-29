@@ -1,0 +1,46 @@
+data:
+parties:
+- name: Arbeiderpartiet
+  program_url: "https://www.arbeiderpartiet.no/partiprogram/"
+- name: Høyre
+  program_url: "https://www.hoyre.no/politikk/partiprogram/"
+- name: Senterpartiet
+  program_url: "https://www.senterpartiet.no/politikk"
+- name: Fremskrittspartiet
+  program_url: "https://www.frp.no/var-politikk"
+- name: Sosialistisk Venstreparti
+  program_url: "https://www.sv.no/politikken/"
+- name: Rødt
+  program_url: "https://roedt.no/politikken"
+- name: Venstre
+  program_url: "https://www.venstre.no/politikk/partiprogram/"
+- name: Miljøpartiet De Grønne
+  program_url: "https://mdg.no/politikk/partiprogram"
+- name: Kristelig Folkeparti
+  program_url: "https://krf.no/politikk/politisk-program/"
+
+
+topics:
+- taxation
+- economy_cost_of_living
+- healthcare
+- education
+- energy_oil_gas
+- climate_environment
+- immigration_integration
+- transport
+- EU_EEA
+
+
+rag:
+chunk_size: 900
+chunk_overlap: 150
+top_k: 5
+min_confidence: 0.55
+forbid_subjective_language: true
+
+
+ui:
+show_original_text: true
+show_citations: true
+neutrality_banner: true
